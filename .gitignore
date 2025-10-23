@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+
+# Entornos / secretos
+.env
+.env.* 
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Builds / assets generados
+/public/js/
+/public/css/output.css
+/dist/
+/build/
+
+# Base de datos local / archivos temporales
+*.sqlite
+*.sqlite3
+*.db
